@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ArticleBrief"
+rootProject.name = "ArticleFeed"
 include(":app")
