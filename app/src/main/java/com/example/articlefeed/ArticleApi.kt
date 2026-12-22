@@ -1,4 +1,4 @@
-package com.example.articlebrief
+package com.example.articlefeed
 
 import retrofit2.http.GET
 import retrofit2.http.Query

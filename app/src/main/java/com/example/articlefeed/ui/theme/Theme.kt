@@ -1,6 +1,5 @@
-package com.example.articlebrief.ui.theme
+package com.example.articlefeed.ui.theme
 
-import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme

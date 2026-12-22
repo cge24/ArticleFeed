@@ -1,4 +1,4 @@
-package com.example.articlebrief
+package com.example.articlefeed
 
 import dagger.Module
 import dagger.Provides

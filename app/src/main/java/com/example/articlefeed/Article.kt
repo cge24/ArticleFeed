@@ -1,4 +1,4 @@
-package com.example.articlebrief
+package com.example.articlefeed
 
 data class ArticleResponse(val response: ResponseBody)
 

@@ -15,13 +15,13 @@ val localProperties = Properties().apply {
 }
 
 android {
-    namespace = "com.example.articlebrief"
+    namespace = "com.example.articlefeed"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.articlebrief"
+        applicationId = "com.example.articlefeed"
         minSdk = 26
         targetSdk = 37
         versionCode = 1

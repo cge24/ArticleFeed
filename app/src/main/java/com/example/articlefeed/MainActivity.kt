@@ -1,4 +1,4 @@
-package com.example.articlebrief
+package com.example.articlefeed
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -8,7 +8,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
-import com.example.articlebrief.ui.theme.ArticleBriefTheme
+import com.example.articlefeed.ui.theme.ArticleBriefTheme
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint

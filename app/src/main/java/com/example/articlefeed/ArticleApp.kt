@@ -1,4 +1,4 @@
-package com.example.articlebrief
+package com.example.articlefeed
 
 import android.app.Application
 import dagger.hilt.android.HiltAndroidApp

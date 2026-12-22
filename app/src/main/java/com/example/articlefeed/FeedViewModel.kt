@@ -1,4 +1,4 @@
-package com.example.articlebrief
+package com.example.articlefeed
 
 import android.util.Log
 import androidx.lifecycle.ViewModel
